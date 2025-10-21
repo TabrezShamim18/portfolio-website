@@ -1,0 +1,375 @@
+:root {
+    --bg-main: #0b0f19;       /* Main background */
+    --bg-dark: #0f1629;       /* Dark card/nav background */
+    --text-light: #ffffff;    /* Primary text color */
+    --text-muted: #ccc;       /* Subtle / secondary text */
+    --accent: #1e90ff;        /* Primary accent color (buttons, links, highlights) */
+    --accent-hover: #187bcd;  /* Accent hover color */
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    overflow-x: hidden;
+}
+
+body {
+    background-color: var(--bg-main);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 12%;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 2rem 0;
+}
+
+section {
+    scroll-margin-top: 90px;
+}
+
+
+/* Navbar */
+
+.navbar {
+    background-color: var(--bg-dark);
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.nav-content {
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 3rem;
+}
+
+.nav-links a {
+    color: var(--text-light);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--accent);
+}
+
+#menu-toggle {
+    display: none;
+    font-size: 1.25rem;
+    cursor: pointer;
+}
+
+
+/* Hero Section */
+
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1rem;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-top: 5rem;
+}
+
+.hero-text {
+    flex: 1 1 300px;
+}
+
+.hero-content h2 {
+    font-size: 2rem;
+}
+
+.hero-content p {
+    color: var(--text-muted);
+}
+
+.hero-image {
+    width: 12rem;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 1.3rem;
+    background-color: var(--accent);
+    padding: 0.7rem 1.2rem;
+    color: var(--text-light);
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: var(--accent-hover);
+}
+
+
+/* About Section */
+
+.about h2 {
+    font-size: 1.8rem;
+    margin-bottom: 0.1rem;
+}
+
+.about p {
+    color: var(--text-muted);
+    max-width: 650px;
+}
+
+.secondary {
+    background-color: var(--accent);
+}
+
+
+/* Skills Section */
+
+.skills h2 {
+    font-size: 1.8rem;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.card {
+    aspect-ratio: 4 / 3;
+    background-color: var(--bg-dark);
+    padding: 1.5rem;
+    border-radius: 12px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.code-logo {
+    font-size: 3rem;
+    padding-top: 2rem;
+}
+
+.card h3 {
+    margin-top: 1rem;
+    color: var(--accent);
+}
+
+
+/* Projects Section */
+
+.projects h2 {
+    font-size: 1.8rem;
+}
+
+.pro-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.pro {
+    aspect-ratio: 4 / 2;
+    background-color: var(--bg-dark);
+    padding: 1.5rem;
+    border-radius: 12px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.pro:hover {
+    transform: translateY(-5px);
+}
+
+.pro h3 {
+    margin-top: 5rem;
+    color: var(--accent);
+}
+
+.pro p {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.link {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+
+/* Contact Section */
+
+.contact h2 {
+    font-size: 1.8rem;
+}
+
+.cont {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 3rem;
+    margin-top: 1rem;
+    background-color: var(--bg-dark);
+    padding: 2rem;
+    border-radius: 12px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.cont-logo {
+    font-size: 2rem;
+    color: #e1e8ed;
+    margin-top: 0.5rem;
+    transition: transform 0.3s, color 0.3s;
+}
+
+.cont-logo:hover {
+    transform: translateY(-2px);
+    color: var(--text-light);
+}
+
+
+/* Footer Section */
+
+.footer {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--bg-dark);
+    margin-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-end {
+    width: 100%;
+    max-width: 1200px;
+    padding: 2rem;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    box-sizing: border-box;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 1024px) {
+    .card-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    #menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 70px;
+        right: 0;
+        background: var(--bg-dark);
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        gap: 1.5rem;
+        padding: 1rem 0;
+        display: none;
+    }
+
+    #nav-menu.active .nav-links {
+        display: flex;
+    }
+
+    .hero-content {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero-image {
+        width: 10rem;
+    }
+
+    .hero-content h2 {
+        font-size: 1.6rem;
+    }
+
+    .about h2 {
+        margin-top: -5rem;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .pro-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cont {
+        flex-direction: row;
+        justify-content: center;
+        gap: 1.5rem;
+        width: 100%;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    .cont-logo {
+        font-size: 1.6rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pro h3 {
+        margin-top: 2rem;
+    }
+
+    .footer-end {
+        padding: 1.5rem 1rem;
+        font-size: 0.85rem;
+        line-height: 1.4;
+    }
+}
