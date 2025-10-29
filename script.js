@@ -5,7 +5,7 @@ const navLinks = document.querySelectorAll(".nav-links a");
 
 menuToggle.addEventListener("click", () => {
     navMenu.classList.toggle("active");
-    menuToggle.classList.toggle("fa-xmark"); // change icon (bars <-> x)
+    menuToggle.classList.toggle("fa-xmark"); // change icon (bars -> x)
 });
 
 // Close menu when a nav link is clicked (mobile)
